@@ -56,3 +56,4 @@ frontend/dist/
 # Misc
 *.swp
 *.swo
+backend/venv/
